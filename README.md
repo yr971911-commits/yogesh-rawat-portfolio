@@ -102,7 +102,7 @@ Import a repository containing these files, select the static/Other framework pr
 - [ ] Check all resume download links.
 - [ ] Use keyboard navigation and reduced-motion preferences.
 - [ ] Check copy email and form validation. With an email app configured, review the generated draft without sending.
-- [ ] Review all six projects, education and contact information for accuracy.
+- [ ] Review all seven projects, education and contact information for accuracy.
 - [ ] Confirm no console errors and check Lighthouse on the final URL.
 
 ## Privacy
